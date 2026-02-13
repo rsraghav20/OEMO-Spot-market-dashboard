@@ -1,0 +1,10 @@
+pandas
+numpy
+selenium
+webdriver-manager
+streamlit
+deltalake
+pyarrow
+openpyxl
+requests
+beautifulsoup4
